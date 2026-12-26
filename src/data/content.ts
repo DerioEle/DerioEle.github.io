@@ -142,47 +142,47 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
       title: 'DriveArena',
       status: 'IN PRODUCTION',
       subtitle:
-        'Multi-tenant SaaS platform built for table tennis academies and tournament operations — handling daily class management, ITTF group stages, live match scoring, knockout brackets, and division promotion for active users.',
+        'Multi-tenant SaaS platform running on Google Cloud Platform (GCP) for table tennis academies and tournament operations — uniting daily class management, tuition & paid registrations, ITTF group stages, live scoring, and knockout brackets for active users.',
       visitLabel: 'Visit drivearena.com.br',
       tabs: [
         {
           id: 'product',
-          label: 'Product & Domain',
-          heading: 'Built for real clubs, coaches, and tournament days',
+          label: 'Product & Payments',
+          heading: 'Built for real clubs, paid events, and tournament days',
           description:
-            'Designed end-to-end as an installable PWA with a responsive workflow that works seamlessly on mobile courtside and desktop administration.',
+            'Designed end-to-end as an installable PWA covering academy operations, billing/payments, and competition management on mobile and desktop.',
           bullets: [
-            'Daily academy operations: student rosters, attendance, classes, and multi-school isolation.',
+            'Academy & financial management: student rosters, attendance, tuition tracking, analytics, and multi-school isolation.',
+            'Payments & billing: SaaS subscription billing and paid tournament registrations integrated into the multi-tenant flow.',
             'Full competition engine: ITTF-compliant group stages, fast digital scorekeeping, automatic tie-breakers, knockout brackets, and category promotion/relegation.',
-            'Type-safe frontend built with React 18, TypeScript, Vite, Tailwind CSS, and TanStack Query with types generated directly from the backend OpenAPI schema.',
           ],
-          tags: ['React 18', 'TypeScript', 'Vite', 'Tailwind CSS', 'TanStack Query', 'PWA'],
+          tags: ['React 18', 'TypeScript', 'Vite', 'TanStack Query', 'Payments & Billing', 'PWA'],
         },
         {
           id: 'backend',
           label: 'Backend & Security',
-          heading: 'Multi-tenant REST API engineered for data integrity',
+          heading: 'Modular NestJS API engineered for financial & multi-tenant integrity',
           description:
-            'Structured modular NestJS architecture with strict tenant boundaries, role-based access control, and contract-first documentation.',
+            'Clean domain-driven modules (billing, paid registrations, tuition, competition engine, media, email, analytics) backed by strict security controls.',
           bullets: [
-            'Multi-tenant isolation per academy with RBAC roles and subscription guards.',
+            'Strict multi-tenant isolation per academy with RBAC roles and subscription guards.',
             'JWT authentication with rotating refresh tokens, bcrypt hashing, Helmet security headers, and global Throttler rate limiting.',
-            'PostgreSQL 16 + Prisma ORM migrations, idempotent seeding, global DTO validation, and Swagger/OpenAPI 3 specs.',
+            'PostgreSQL 16 + Prisma ORM migrations, media processing with Sharp, OpenAPI 3 contract generation for the frontend, and Swagger locked down in production.',
           ],
           tags: ['NestJS 10', 'PostgreSQL 16', 'Prisma ORM', 'JWT Rotation', 'RBAC', 'OpenAPI 3'],
         },
         {
           id: 'infra',
-          label: 'Infra & Operations',
-          heading: 'Containerized delivery, automated backups & verification',
+          label: 'GCP Infra & Ops',
+          heading: 'Google Cloud Run, multi-environment CI/CD & encrypted backups',
           description:
-            'Production infrastructure designed for reliability, repeatable deploys, and disaster recovery without manual intervention.',
+            'Production cloud infrastructure engineered for automated delivery, isolated DEV/PROD environments, and resilient disaster recovery.',
           bullets: [
-            'Dockerized API and database services with clean environment separation.',
-            'Automated CI/CD deployment workflow via GitHub Actions with post-deploy remote smoke tests.',
-            'Scheduled PostgreSQL backups and restore tooling to S3-compatible object storage (Cloudflare R2), plus automated token cleanup jobs and Jest unit/E2E tests.',
+            'Containerized API deployed to Google Cloud Platform (GCP Cloud Run) with Docker images versioned in GCP Artifact Registry across DEV and PROD environments.',
+            'Automated GitHub Actions CI/CD running Prisma validation, unit tests, E2E contract tests against live PostgreSQL 16 containers, and post-deploy remote smoke tests.',
+            'GCP Cloud Run Jobs automatically synced on each deploy for scheduled, encrypted PostgreSQL backups to Cloudflare R2 (S3-compatible) with tested restore tooling.',
           ],
-          tags: ['Docker', 'GitHub Actions', 'Cloudflare R2', 'Jest E2E', 'Smoke Tests'],
+          tags: ['GCP Cloud Run', 'Artifact Registry', 'Cloud Run Jobs', 'Docker', 'Cloudflare R2', 'Jest E2E'],
         },
       ],
     },
@@ -204,9 +204,9 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           title: 'DriveArena',
           category: 'web',
           badge: { label: 'IN PRODUCTION', tone: 'cyan' },
-          stack: ['NestJS', 'React', 'PostgreSQL 16', 'Docker', 'Cloudflare R2'],
-          summary: 'Multi-tenant SaaS for table tennis academies and ITTF tournament operations.',
-          details: 'Private production repositories. Full backend API, PWA frontend, CI/CD, and automated R2 backups.',
+          stack: ['GCP Cloud Run', 'NestJS', 'React', 'PostgreSQL 16', 'Payments', 'Cloudflare R2'],
+          summary: 'Multi-tenant SaaS on GCP for table tennis academies, billing/payments, and ITTF tournaments.',
+          details: 'Private production repositories. Cloud Run + Artifact Registry (DEV/PROD), Cloud Run Jobs, encrypted R2 backups, and E2E CI/CD.',
           liveUrl: 'https://drivearena.com.br',
         },
         {
@@ -271,10 +271,10 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           location: 'Manaus, AM · Hybrid',
           current: true,
           summary:
-            'Full backend development lifecycle and AWS cloud engineering, collaborating across teams on scalable architectures, data modeling, and AI integration.',
+            'Full backend development lifecycle, AWS cloud engineering, and heavy process automation powered by AI integrations across engineering and operational workflows.',
           highlights: [
-            'Building and evolving RESTful APIs, microservices, and relational/non-relational database schemas.',
-            'Designing and managing scalable AWS cloud infrastructure with integrated AI solutions.',
+            'Automating complex engineering and operational processes through AI integrations and cloud-native workflows.',
+            'Building and evolving RESTful APIs, microservices, and relational/non-relational database schemas on AWS.',
             'Previously architected CI/CD testing pipelines with Allure 3 web reporting (cutting 30 min of manual work per run) and Jira workflow automations.',
           ],
         },
@@ -357,7 +357,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
         {
           title: 'Backend & Cloud',
           accent: 'purple',
-          items: ['TypeScript', 'NestJS', 'Node.js', 'Python', 'Java', 'AWS', 'PostgreSQL', 'Prisma', 'Cloudflare R2'],
+          items: ['TypeScript', 'NestJS', 'Node.js', 'Python', 'Java', 'AWS', 'GCP (Cloud Run)', 'PostgreSQL', 'Prisma', 'Cloudflare R2'],
         },
         {
           title: 'Frontend & Mobile',
@@ -417,47 +417,47 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
       title: 'DriveArena',
       status: 'EM PRODUÇÃO',
       subtitle:
-        'Plataforma SaaS multi-tenant para gestão de escolinhas e competições de tênis de mesa — cobrindo rotina de turmas, fases de grupos padrão ITTF, súmula rápida, mata-mata e acesso/rebaixamento com usuários ativos.',
+        'Plataforma SaaS multi-tenant rodando no Google Cloud Platform (GCP) para gestão de escolinhas e competições de tênis de mesa — reunindo gestão de turmas, mensalidades, inscrições pagas, grupos padrão ITTF, súmula rápida e mata-mata com usuários ativos.',
       visitLabel: 'Acessar drivearena.com.br',
       tabs: [
         {
           id: 'product',
-          label: 'Produto & Domínio',
-          heading: 'Feito para escolinhas reais, técnicos e dias de etapa',
+          label: 'Produto & Pagamentos',
+          heading: 'Feito para escolinhas reais, eventos pagos e dias de etapa',
           description:
-            'Desenhado de ponta a ponta como PWA instalável, funcionando com fluidez tanto no celular à beira da mesa quanto na administração em desktop.',
+            'Desenhado de ponta a ponta como PWA instalável, cobrindo operação diária, cobranças/pagamentos e gestão de torneios no celular e desktop.',
           bullets: [
-            'Gestão diária da escolinha: alunos, turmas, chamadas e isolamento entre organizações.',
+            'Gestão diária e financeira da escolinha: alunos, turmas, chamadas, mensalidades, analytics e isolamento entre organizações.',
+            'Pagamentos e cobrança: fluxo de assinaturas SaaS e inscrições pagas de torneios integrados à arquitetura multi-tenant.',
             'Motor completo de competições: grupos padrão ITTF, súmula rápida, critérios de desempate, mata-mata e mudança automática de categoria.',
-            'Frontend tipado em React 18, TypeScript, Vite, Tailwind CSS e TanStack Query com contratos gerados direto do schema OpenAPI da API.',
           ],
-          tags: ['React 18', 'TypeScript', 'Vite', 'Tailwind CSS', 'TanStack Query', 'PWA'],
+          tags: ['React 18', 'TypeScript', 'Vite', 'TanStack Query', 'Pagamentos & Billing', 'PWA'],
         },
         {
           id: 'backend',
           label: 'Backend & Segurança',
-          heading: 'API REST multi-tenant pensada para integridade de dados',
+          heading: 'API modular em NestJS pensada para integridade financeira e multi-tenant',
           description:
-            'Arquitetura modular em NestJS com isolamento estrito por escolinha, controle de acesso por papel e contratos documentados.',
+            'Módulos bem isolados (billing, inscrições pagas, mensalidades, motor de competições, mídia, email e analytics) com controles rigorosos de segurança.',
           bullets: [
-            'Isolamento multi-tenant por escolinha com RBAC e guards de assinatura.',
+            'Isolamento multi-tenant estrito por escolinha com RBAC e guards de assinatura.',
             'Autenticação JWT com rotação de refresh tokens, hash bcrypt, cabeçalhos Helmet e rate limiting global com Throttler.',
-            'PostgreSQL 16 + Prisma ORM com migrations, seed idempotente, validação global de DTOs e Swagger/OpenAPI 3.',
+            'PostgreSQL 16 + Prisma ORM com migrations, processamento de imagens com Sharp, tipagem gerada via OpenAPI 3 para o frontend e Swagger bloqueado em produção.',
           ],
           tags: ['NestJS 10', 'PostgreSQL 16', 'Prisma ORM', 'JWT Rotation', 'RBAC', 'OpenAPI 3'],
         },
         {
           id: 'infra',
-          label: 'Infra & Operação',
-          heading: 'Deploy containerizado, backups automáticos e verificação',
+          label: 'Infra GCP & Ops',
+          heading: 'Google Cloud Run, CI/CD multi-ambiente e backups criptografados',
           description:
-            'Infraestrutura de produção focada em estabilidade, entregas repetíveis e recuperação de desastres sem processo manual.',
+            'Infraestrutura em nuvem focada em entregas automatizadas, separação limpa entre DEV/PROD e recuperação resiliente de dados.',
           bullets: [
-            'Serviços de API e banco containerizados com Docker e separação limpa de ambientes.',
-            'Pipeline automatizado de CI/CD via GitHub Actions com smoke tests remotos pós-deploy.',
-            'Backups programados e restore do PostgreSQL em object storage compatível com S3 (Cloudflare R2), limpeza automática de tokens e testes unitários/E2E com Jest.',
+            'API containerizada publicada no Google Cloud Platform (GCP Cloud Run) com imagens Docker versionadas no GCP Artifact Registry em ambientes DEV e PROD.',
+            'CI/CD no GitHub Actions executando validação Prisma, testes unitários, testes de contrato E2E contra containers PostgreSQL 16 e smoke tests remotos pós-deploy.',
+            'GCP Cloud Run Jobs sincronizados automaticamente a cada deploy para backups criptografados e agendados do PostgreSQL no Cloudflare R2 (S3-compatível) com restore validado.',
           ],
-          tags: ['Docker', 'GitHub Actions', 'Cloudflare R2', 'Jest E2E', 'Smoke Tests'],
+          tags: ['GCP Cloud Run', 'Artifact Registry', 'Cloud Run Jobs', 'Docker', 'Cloudflare R2', 'Jest E2E'],
         },
       ],
     },
@@ -479,9 +479,9 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           title: 'DriveArena',
           category: 'web',
           badge: { label: 'EM PRODUÇÃO', tone: 'cyan' },
-          stack: ['NestJS', 'React', 'PostgreSQL 16', 'Docker', 'Cloudflare R2'],
-          summary: 'SaaS multi-tenant para gestão de escolinhas e competições de tênis de mesa.',
-          details: 'Repositórios privados em produção. API completa, frontend PWA, CI/CD e backups automatizados no R2.',
+          stack: ['GCP Cloud Run', 'NestJS', 'React', 'PostgreSQL 16', 'Pagamentos', 'Cloudflare R2'],
+          summary: 'SaaS multi-tenant no GCP para escolinhas, pagamentos/cobrança e competições ITTF.',
+          details: 'Repositórios privados em produção. Cloud Run + Artifact Registry (DEV/PROD), Cloud Run Jobs, backups criptografados no R2 e CI/CD E2E.',
           liveUrl: 'https://drivearena.com.br',
         },
         {
@@ -546,10 +546,10 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
           location: 'Manaus, AM · Híbrido',
           current: true,
           summary:
-            'Atuação em todo o ciclo de desenvolvimento backend e engenharia em nuvem AWS, colaborando em arquiteturas escaláveis, modelagem de dados e integração com IA.',
+            'Desenvolvimento backend, engenharia em nuvem AWS e forte atuação automatizando processos operacionais e de engenharia com integração de Inteligência Artificial.',
           highlights: [
-            'Desenvolvimento e evolução de APIs RESTful, microsserviços e modelagem de bancos relacionais e não-relacionais.',
-            'Arquitetura e gerenciamento de infraestrutura escalável na AWS com integração de soluções de Inteligência Artificial.',
+            'Automação de múltiplos processos internos e de engenharia integrando soluções de IA a fluxos em nuvem.',
+            'Desenvolvimento e evolução de APIs RESTful, microsserviços e modelagem de bancos relacionais e não-relacionais na AWS.',
             'Anteriormente estruturou pipelines CI/CD de testes com relatórios web via Allure 3 (reduzindo 30 min por execução) e automações no Jira.',
           ],
         },
@@ -632,7 +632,7 @@ export const CONTENT: Record<Lang, PortfolioContent> = {
         {
           title: 'Backend & Cloud',
           accent: 'purple',
-          items: ['TypeScript', 'NestJS', 'Node.js', 'Python', 'Java', 'AWS', 'PostgreSQL', 'Prisma', 'Cloudflare R2'],
+          items: ['TypeScript', 'NestJS', 'Node.js', 'Python', 'Java', 'AWS', 'GCP (Cloud Run)', 'PostgreSQL', 'Prisma', 'Cloudflare R2'],
         },
         {
           title: 'Frontend & Mobile',
