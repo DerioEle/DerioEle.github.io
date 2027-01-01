@@ -131,17 +131,33 @@ export function App() {
                 {c.hero.availability}
               </div>
 
-              <div>
-                <p className="font-mono text-xs font-semibold tracking-[0.18em] text-[#A855F7] mb-2">
-                  {c.hero.eyebrow}
-                </p>
-                <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-[#F8FAFC]">
-                  {c.hero.title}
-                </h1>
-                <p className="mt-3 text-base sm:text-lg font-medium text-[#D8B4FE]">
-                  {c.hero.role}
-                </p>
+              <div className="flex items-center gap-4 sm:gap-5">
+                <div className="relative shrink-0">
+                  <div className="pointer-events-none absolute -inset-1 rounded-2xl bg-gradient-to-br from-[#A855F7] via-[#C084FC] to-[#38BDF8] opacity-65 blur-[6px]" />
+                  <div className="relative h-20 w-20 sm:h-24 sm:w-24 rounded-2xl p-[2px] bg-gradient-to-br from-[#A855F7] to-[#38BDF8]">
+                    <div className="h-full w-full overflow-hidden rounded-[14px] bg-[#130E22]">
+                      <img
+                        src="/avatar.jpg"
+                        alt="Dério Crisóstomo"
+                        className="h-full w-full object-cover object-[52%_36%] scale-125"
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <p className="font-mono text-xs font-semibold tracking-[0.18em] text-[#A855F7] mb-1.5">
+                    {c.hero.eyebrow}
+                  </p>
+                  <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-[#F8FAFC]">
+                    {c.hero.title}
+                  </h1>
+                </div>
               </div>
+
+              <p className="text-base sm:text-lg font-medium text-[#D8B4FE]">
+                {c.hero.role}
+              </p>
 
               <p className="text-sm sm:text-base text-[#94A3B8] leading-relaxed max-w-2xl">
                 {c.hero.bio}
